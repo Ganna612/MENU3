@@ -1,0 +1,121 @@
+*{
+    padding: 0px;
+    margin:0px;
+    }
+.parent{
+    background-image:url(./aya.jpg) ;
+    height: 100vh;
+   background-repeat: no-repeat;
+   background-size: cover;
+   color:aliceblue;
+   display: flex;
+   flex-direction: row;
+}
+.child1 .h1{ 
+   background-color: rgb(9, 95, 95);
+    /* border-radius: 15px; */
+    width: 300px;
+    height: auto;
+    padding: 20px;
+    /* border-radius: 10px; */
+    /* padding: 40px; */
+    /* margin:90px; */
+    padding: 25px;
+    /* margin-bottom:40px; */
+    font-size: 35px;
+    padding-right: 3px;
+}
+.child3{
+    width:200px;
+    height: 200px;
+    /* margin:90px; */
+    width: 300px;
+    height: auto;
+    padding: 14px;
+    /* border-radius: 10px 10px; */
+    background-color: aliceblue;
+    color: black;
+}
+.child1{
+    /* display: flex; */
+    width:100%;
+    height:200px;
+    margin:0px;
+    margin-top: 10px;
+margin-left: 160px;
+}
+.child3 button{
+    width:100px;
+border-radius: 10px;
+background-color: rgb(15, 121, 68);
+/* align-content: center; */
+margin-left: 80px;
+box-shadow: 2px 2px rgb(153, 151, 151);
+}
+.child4{
+     display: flex; 
+    align-items: center;
+    background-color: rgb(238, 109, 131);
+    width: 330px;
+    color: black;
+    border-radius: 15px;
+}
+.child4 .gf{
+    font-size: 22px;
+}
+.child4 .text1{
+    /* margin-bottom:20px; */
+    padding-left:30px ;
+    /* padding-bottom: 20px; */
+    /* bottom: 30px; */
+
+}
+.child4 img{
+    width: 110px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 4px 4px rgb(153, 149, 149);
+    margin-left: 10px;
+}
+.child4 .icon1{
+    padding-left:130px ;
+}
+.child2{
+    background-color: rgb(81, 240, 161);
+    border-radius: 15px;
+    width: 600px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    color:black;
+margin-right: 220px;
+
+}
+.child2 img{
+    margin-left: 70px;
+height: 300px;
+border-radius: 15px;
+box-shadow: 4px 4px rgb(107, 106, 106);
+
+}
+.reman{
+    font-size: 50px;
+    margin-left: 80px;
+}
+.child2 p{
+color: rgb(70, 67, 67);
+    margin-left: 100px;
+}
+.child2 button{
+    width:230px;
+    border-radius: 10px;
+    background-color: rgb(39, 145, 92);
+    margin-left: 35px;
+    box-shadow: 2px 2px rgb(153, 151, 151);
+    height: 50px;
+    font-size: 20px;
+    padding: 10px;
+}
+.child2 button:hover{
+    box-shadow: 6px 6px rgb(2, 112, 59);
+}
